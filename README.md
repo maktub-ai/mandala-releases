@@ -1,14 +1,7 @@
 # Mandala releases
 
-Official installer downloads for [Mandala](https://mandala.pub).
-This repository contains installers, checksums and release notes only. The application source repository remains private.
+Download the current development release from [GitHub Latest](https://github.com/maktub-ai/mandala-releases/releases/latest) or the [official website](https://mandala.pub/). The release page includes the macOS (Apple Silicon) DMG, Windows x64 EXE, release notes, and SHA256SUMS.txt.
 
-## macOS preview
+Check the release notes for signing, platform availability, and upgrade guidance. Stop the runtime before replacing an existing installation.
 
-[Download for Apple Silicon](https://github.com/maktub-ai/mandala-releases/releases/download/v0.1.2-preview.20261108/Mandala-0.1.2-preview.20261108-mac-arm64.dmg)
-
-[Release notes and SHA256 checksums](https://github.com/maktub-ai/mandala-releases/releases/tag/v0.1.2-preview.20261108)
-
-The current preview is ad-hoc signed and not Apple-notarized. Windows and Intel Mac installers are not currently published. Stop the runtime before replacing an existing installation.
-
-New versions appear under [Releases](https://github.com/maktub-ai/mandala-releases/releases). Preview versions are explicitly labeled.
+[Application source](https://github.com/maktub-ai/mandala)
